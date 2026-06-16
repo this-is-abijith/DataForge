@@ -1,0 +1,13 @@
+# Environment
+venv/
+.env
+*.pyc
+__pycache__/
+
+# Uploaded/generated files (runtime data, not code)
+uploads/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db

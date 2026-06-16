@@ -1,0 +1,12 @@
+flask
+flask-cors
+pandas
+numpy
+scipy
+requests
+python-dotenv
+openpyxl
+xlrd
+reportlab
+python-docx
+faker
